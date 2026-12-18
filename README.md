@@ -1,5 +1,5 @@
 # LOgistic_Regression
-Logistic regression on Goggle Colab useing python.
+Logistic regression on Goggle Colab using python.
 Insurance Claim Prediction using Logistic Regression
 
 A classification project that predicts whether a motor insurance policyholder will make a claim, using Logistic Regression in Python (Google Colab).
